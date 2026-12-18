@@ -1,0 +1,17 @@
+# Environnement Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Configuration locale
+.env
+
+# VS Code
+.vscode/
+
+# Fichiers système
+.DS_Store
